@@ -70,10 +70,10 @@ title.alignment = WD_ALIGN_PARAGRAPH.CENTER
 details = document.add_table(rows=4, cols=2)
 details.style = "Table Grid"
 for row, (label, value) in enumerate((
-    ("Name", "[YOUR NAME]"),
-    ("Matric Number", "[YOUR MATRIC NUMBER]"),
+    ("Name", "Eburu Jephthah Makwachi"),
+    ("Matric Number", "UICTO/UG/2025/0104"),
     ("Course Code", "CPE 211"),
-    ("Module Number", "[MODULE NUMBER]"),
+    ("Module Number", "W4"),
 )):
     details.cell(row, 0).text = label
     details.cell(row, 1).text = value
@@ -162,7 +162,6 @@ document.add_picture(str(SCREENSHOTS / "task4-calculations-600px.png"), width=In
 document.add_heading("Git and Submission Checklist", level=2)
 document.add_paragraph("Git repository: not yet linked; the portfolio files must be committed and pushed.")
 document.add_paragraph("Deployment: add the live URL after deployment.")
-document.add_paragraph("Submission: add the student's name, matric number and module number before exporting.")
 
 output = ROOT / "CPE_211_Submission.docx"
 document.save(output)
