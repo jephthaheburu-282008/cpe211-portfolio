@@ -80,8 +80,8 @@ for row, (label, value) in enumerate((
 
 document.add_paragraph()
 document.add_heading("Portfolio Links", level=2)
-document.add_paragraph("GitHub portfolio repository: [PASTE GITHUB REPOSITORY URL]")
-document.add_paragraph("Live URL: [PASTE DEPLOYED URL]")
+document.add_paragraph("GitHub portfolio repository: https://github.com/jephthaheburu-282008/cpe211-portfolio")
+document.add_paragraph("Live URL: https://jephthaheburu-282008.github.io/cpe211-portfolio/")
 
 document.add_heading("Task 1: Flexbox Navigation and Hero", level=2)
 document.add_paragraph(
