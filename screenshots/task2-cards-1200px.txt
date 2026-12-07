@@ -1,0 +1,2 @@
+Viewport: 1200px
+Cards per line: 5

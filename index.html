@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio | CPE 211</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top">Student Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#positioning">Positioning</a></li>
+        <li><a href="#calculations">Calculations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">CPE 211 Portfolio</p>
+        <h1 id="hero-title">Hi, I'm [Your Name]</h1>
+        <p class="tagline">Building clear, responsive web experiences one layout at a time.</p>
+        <a class="cta" href="#skills">Explore my skills</a>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">My toolkit</p>
+        <h2>Skills Cards</h2>
+      </div>
+
+      <div class="cards">
+        <article class="skill-card">
+          <span class="label label-new">New</span>
+          <h3>HTML</h3>
+          <p>Semantic structure and accessible page content.</p>
+          <a href="#positioning">Learn more</a>
+        </article>
+        <article class="skill-card">
+          <span class="label label-learning">Learning</span>
+          <h3>CSS</h3>
+          <p>Responsive layouts with Flexbox and modern styling.</p>
+          <a href="#positioning">Learn more</a>
+        </article>
+        <article class="skill-card">
+          <span class="label label-expert">Expert</span>
+          <h3>JavaScript</h3>
+          <p>Interactive behaviour and browser-side logic.</p>
+          <a href="#positioning">Learn more</a>
+        </article>
+        <article class="skill-card">
+          <span class="label label-learning">Learning</span>
+          <h3>Git</h3>
+          <p>Version control for organised, collaborative projects.</p>
+          <a href="#positioning">Learn more</a>
+        </article>
+        <article class="skill-card">
+          <span class="label label-new">New</span>
+          <h3>Responsive Design</h3>
+          <p>Layouts that adapt across screens and devices.</p>
+          <a href="#positioning">Learn more</a>
+        </article>
+        <article class="skill-card">
+          <span class="label label-expert">Expert</span>
+          <h3>Problem Solving</h3>
+          <p>Breaking requirements into clear, testable steps.</p>
+          <a href="#positioning">Learn more</a>
+        </article>
+      </div>
+
+      <div class="fit-summary">
+        <h3>Observed card counts</h3>
+        <ul>
+          <li><strong>1200px viewport:</strong> 5 cards per line</li>
+          <li><strong>800px viewport:</strong> 3 cards per line</li>
+          <li><strong>400px viewport:</strong> 2 cards per line</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section positioning" id="positioning">
+      <div class="section-heading">
+        <p class="eyebrow">CSS Positioning</p>
+        <h2>Positioning Reference</h2>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Position value</th>
+              <th>In normal flow?</th>
+              <th>Offsets measured from</th>
+              <th>One use on this site</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>static</code></td>
+              <td>Yes</td>
+              <td>Not applicable; top/right/bottom/left do not offset it</td>
+              <td>Default placement of the main content sections</td>
+            </tr>
+            <tr>
+              <td><code>relative</code></td>
+              <td>Yes, but the visual position can be offset</td>
+              <td>Its own original normal-flow position</td>
+              <td>Relative positioning provides an anchor context for card labels</td>
+            </tr>
+            <tr>
+              <td><code>absolute</code></td>
+              <td>No</td>
+              <td>Nearest positioned ancestor</td>
+              <td>Places each "New", "Learning" or "Expert" label at the card's top-right corner</td>
+            </tr>
+            <tr>
+              <td><code>fixed</code></td>
+              <td>No</td>
+              <td>The browser viewport</td>
+              <td>Places the Back to top button at the bottom-right</td>
+            </tr>
+            <tr>
+              <td><code>sticky</code></td>
+              <td>Yes, until it reaches the threshold</td>
+              <td>The nearest scrolling ancestor and <code>top</code> offset</td>
+              <td>Keeps the header visible with <code>top: 0</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="calculations">
+      <div class="section-heading">
+        <p class="eyebrow">Flexbox math</p>
+        <h2>Task 4 Calculations</h2>
+      </div>
+
+      <div class="calculation-grid">
+        <article class="calculation">
+          <h3>1. Free space and distribution</h3>
+          <p>Three 160px items use 480px of the 1000px container, leaving 520px.</p>
+          <ul>
+            <li><code>space-between</code>: 520px / 2 = <strong>260px per gap</strong></li>
+            <li><code>space-around</code>: 520px / 3 = 173.33px total unit space; each item gets 86.67px half-space at both sides, so <strong>173.33px between item boxes</strong></li>
+            <li><code>space-evenly</code>: 520px / 4 = <strong>130px before, between and after</strong></li>
+          </ul>
+        </article>
+        <article class="calculation">
+          <h3>2. Unequal flex-grow factors</h3>
+          <p>The bases add to 600px, leaving 600px to distribute using grow factors 1 + 2 + 1 = 4.</p>
+          <ul>
+            <li>First: 200px + (600px / 4 × 1) = <strong>350px</strong></li>
+            <li>Second: 200px + (600px / 4 × 2) = <strong>500px</strong></li>
+            <li>Third: 200px + (600px / 4 × 1) = <strong>350px</strong></li>
+          </ul>
+          <p>Total: 350px + 500px + 350px = 1200px.</p>
+        </article>
+        <article class="calculation">
+          <h3>3. Unequal flex-shrink factors</h3>
+          <p>Two 400px bases create an 800px sum in a 600px container, so 200px must be removed.</p>
+          <p>Weighted shrink: (400 × 1) + (400 × 2) = 1200.</p>
+          <ul>
+            <li>First removal: 200 × (400 / 1200) = <strong>66.67px</strong>; final width <strong>333.33px</strong></li>
+            <li>Second removal: 200 × (800 / 1200) = <strong>133.33px</strong>; final width <strong>266.67px</strong></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>
